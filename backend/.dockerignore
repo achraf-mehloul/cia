@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+venv
+.venv
+club.db
+*.db
+.env
+uploads/*
+!uploads/.gitkeep
+.pytest_cache
+.coverage
