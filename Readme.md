@@ -18,6 +18,5 @@ python app.py
 
 ## run the frontend React
 
-cd official-club-hub
 bun install
 bun dev
