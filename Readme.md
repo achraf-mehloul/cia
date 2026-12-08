@@ -20,3 +20,5 @@ python app.py
 
 bun install
 bun dev
+npm install 
+npm run dev
